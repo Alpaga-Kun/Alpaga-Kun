@@ -1,3 +1,19 @@
+<div align="center">
+
+# ✨ Welcome to My GitHub Profile! ✨
+
+### Hello! I'm [Team BODZEN](https://github.com/Alpaga-Kun), a passionate data engineer from Reunion Island 🌋🏝️
+
+</div>
+
+I am currently an EPITECH student dedicated to pushing the boundaries of data engineering by utilizing cutting-edge technologies and innovative approaches to solve complex problems. My professional journey is driven by a passion for learning and a commitment to excellence.
+
+<div align="center">
+
+![Visitor Count](https://komarev.com/ghpvc/?username=Alpaga-Kun&color=blueviolet)
+
+</div>
+
 <table align="center" style="border-collapse: collapse; width: 80%;">
   <tr>
     <td align="center" style="padding: 10px; border: 1px solid #ccc; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); background-color: #f9f9f9;">
@@ -21,44 +37,36 @@
   </tr>
 </table>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Alpaga-Kun&color=blueviolet)
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![NestJS](https://img.shields.io/badge/-NestJS-ea2845?style=flat-square&logo=nestjs&logoColor=white)](https://nestjs.com/)
-[![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactjs.org/)
 [![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://en.wikipedia.org/wiki/C%2B%2B)
 [![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Alpaga-Kun&theme=radical)
+## 📜 My Expertise and Skills
+- **Programming Languages:** Python, JavaScript (React, NestJS), SQL
+- **Technologies:** Node.js, React Native, NoCode Platforms
+- **Concepts:** Data Engineering, Full-Stack Development, Cloud Computing
+- **Soft Skills:** Quick Learner, Problem Solving, Excellent Communication, Time Management
 
-# ✨ Welcome to My GitHub Profile! ✨
+## 🌱 Learning & Development
+Currently deepening my skills in data modeling, database design, and API integration. Actively participating in various coding challenges and projects to refine my technical and soft skills.
 
-Hello! I'm [Alpaga-Kun](https://github.com/Alpaga-Kun), a passionate developer from Reunion Island 🌋🏝️ 
-I love exploring new technologies and building innovative projects. One of the things that excites me the most is exploring new technologies and figuring out how they can be harnessed to build innovative and impactful projects. The ever-evolving nature of technology keeps me on my toes, and I thrive in environments where I can solve complex problems, learn new skills, and continuously challenge myself. 
+## 📈 Projects
+Check out my latest projects [here](https://github.com/Alpaga-Kun).
 
-## 💻 Projects
-- https://github.com/Alpaga-Kun/DataPacaHub
+## 📫 How to Reach Me
+Feel free to connect with me for collaborations or any inquiries:
 
-## 📱 Connect with Me
+- **Email:** team.bodzen@epitech.eu
+- [LinkedIn Profile](https://www.linkedin.com/in/team-bodzen/)
 
-- [LinkedIn](https://www.linkedin.com/in/team-bodzen/)
-
-## 📩 Contact
-
-Feel free to reach out if you have any questions or would like to collaborate:
-
-- Email: Loading in progress...
-
-## 📜 Certifications or Courses
-- In progress...
+## 💼 Professional Experience
+Proud to be part of projects that enhance user experiences through technology at companies like PHAR (Data Engineer), Gaspach.io (NoCode Developer), and more.
 
 ## 📜 Quote That Inspires Me
 > "Matthew 21:22 - Whatever you ask in faith through prayer, you will receive."
 
 ## 🎮 Fun Facts or Hobbies
-### 🦈 Professional
-- I love exploring new languages, manipulating data, and automating things in general.
-
-### 🐋 Personal
-- I'm an avid gamer, with League of Legends being my go-to game.
-- I also enjoy walking, hiking, and working out. 
+- **Professional:** Enthusiastic about exploring new programming languages and automation.
+- **Personal:** Avid gamer and nature enthusiast who enjoys hiking and outdoor adventures.
