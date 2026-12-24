@@ -27,12 +27,12 @@
 <div align="center">
 
 <a href="https://github.com/kaniar-lab/wifi-antennes"><img width="32%" alt="Wi-Fi Antennes: measures Wi-Fi signal live and helps you aim your PC's antennas. C#, Windows." src="assets/card-wifi-antennes.png"></a>
-<a href="https://github.com/Alpaga-Kun/HPFO-Report"><img width="32%" alt="HPFO-Report: turns ActivityWatch data into a weekly log written by a local AI. Python, Ollama." src="assets/card-hpfo-report.png"></a>
+<img width="32%" alt="Discord-Cartes: trading card game on Discord, open boosters, collect, trade. JavaScript, Discord." src="assets/card-discord-cartes.png">
 <a href="https://github.com/Alpaga-Kun/YT-Orchestrator"><img width="32%" alt="YT-Orchestrator: downloads, sorts and backs up playlists to the cloud. Python, Azure." src="assets/card-yt-orchestrator.png"></a>
 
 </div>
 
-**🔨 In the workshop:** *Véy out kouran*, which shows what your PC costs in electricity, and a trading card game on Discord.
+**🔨 In the workshop:** *Véy out kouran*, which shows what your PC costs in electricity.
 
 ## 🛠️ Toolbox
 
